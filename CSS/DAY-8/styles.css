@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #fff;
+}
+
+h1{
+    text-align: center;
+    color: darkblue;
+}
+
+h2{
+    color: #555;
+    margin-top: 35px;
+}
+
+/* Task 1 */
+.task1 {
+    width: 300px;
+    padding: 20px;
+    border: 10px solid green;
+    background-color: lightgreen;
+}
+
+/* Task 2 */
+.task2 {
+    width: 200px;
+    background-color: lightblue;
+}
+
+/* Task 3 */
+.task3 {
+    border: 2px solid red;
+    background-color: #ffdddd;
+}
+
+/* Task 4 */
+.task4 {
+    padding: 25px;
+    border: 2px solid black;
+    background-color: lightyellow;
+}
+
+/* Task 5 */
+.task5 {
+    margin-left: 25px;
+    border: 2px solid blue;
+    background-color: lightblue;
+}
+
+/* Task 6 */
+.task6 {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid green;
+    margin: 10px;
+    background-color: lightgreen;
+}
+
+/* Task 7 */
+.task7 {
+    height: 50px;
+    padding: 15px;
+    border: 5px solid red;
+    background-color: pink;
+}
+
+/* Task 8 */
+.task8 {
+    width: 300px;
+    padding: 20px;
+    border: 5px solid black;
+    margin: 10px;
+    box-sizing: content-box;
+    background-color: lightyellow;
+}
+
+/* Task 9 */
+.task9 {
+    width: 600px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 0 auto;
+    box-sizing: content-box;
+    background-color: lightblue;
+}
+
+/* Task 10 */
+.container {
+    width: 600px;
+    display: flex;
+    gap: 10px;
+}
+
+.container button {
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Task 11 */
+.task11 {
+    padding: 40px 10px 20px 50px;
+    border: 2px solid green;
+    background-color: lightgreen;
+}
