@@ -1,0 +1,591 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 12 - JavaScript Assignment</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #222;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .task {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+
+        h2 {
+            color: #2563eb;
+            margin-top: 0;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+            width: 180px;
+            max-width: 100%;
+        }
+
+        button {
+            padding: 10px 18px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        .output {
+            background-color: #eef2ff;
+            padding: 12px;
+            margin-top: 12px;
+            border-radius: 5px;
+            min-height: 35px;
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        label {
+            display: inline-block;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Day 12 - JavaScript Assignment</h1>
+
+    <div class="container">
+
+        <!-- TASK 1: Arithmetic Operators -->
+
+        <div class="task">
+
+            <h2>Task 1: Arithmetic Operators</h2>
+
+            <input type="number" id="num1" placeholder="Enter first number">
+
+            <input type="number" id="num2" placeholder="Enter second number">
+
+            <br>
+
+            <button onclick="arithmetic()">Calculate</button>
+
+            <div class="output" id="result1">
+                Results will appear here.
+            </div>
+
+        </div>
+
+
+        <!-- TASK 2: Assignment Operators -->
+
+        <div class="task">
+
+            <h2>Task 2: Assignment Operators</h2>
+
+            <p>Initial value: 10</p>
+
+            <button onclick="assignment()">Calculate</button>
+
+            <div class="output" id="result2">
+                Final value will appear here.
+            </div>
+
+        </div>
+
+
+        <!-- TASK 3: Comparison Operators -->
+
+        <div class="task">
+
+            <h2>Task 3: Comparison Operators</h2>
+
+            <input type="number" id="compare1" placeholder="Enter first number">
+
+            <input type="number" id="compare2" placeholder="Enter second number">
+
+            <br>
+
+            <button onclick="comparison()">Compare</button>
+
+            <div class="output" id="result3">
+                Comparison results will appear here.
+            </div>
+
+        </div>
+
+
+        <!-- TASK 4: Logical Operators -->
+
+        <div class="task">
+
+            <h2>Task 4: Logical Operators</h2>
+
+            <label>
+                First Value:
+                <select id="bool1">
+                    <option value="true">True</option>
+                    <option value="false">False</option>
+                </select>
+            </label>
+
+            <label>
+                Second Value:
+                <select id="bool2">
+                    <option value="true">True</option>
+                    <option value="false">False</option>
+                </select>
+            </label>
+
+            <br>
+
+            <button onclick="logical()">Check Logical Operators</button>
+
+            <div class="output" id="result4">
+                Logical results will appear here.
+            </div>
+
+        </div>
+
+
+        <!-- TASK 5: Ternary Operator -->
+
+        <div class="task">
+
+            <h2>Task 5: Even or Odd</h2>
+
+            <input type="number" id="evenNumber" placeholder="Enter a number">
+
+            <br>
+
+            <button onclick="evenOdd()">Check Number</button>
+
+            <div class="output" id="result5">
+                Result will appear here.
+            </div>
+
+        </div>
+
+
+        <!-- TASK 6: Salary Calculator -->
+
+        <div class="task">
+
+            <h2>Task 6: Salary Calculator</h2>
+
+            <input type="number" id="salary" placeholder="Enter basic salary">
+
+            <br>
+
+            <button onclick="salaryCalculator()">Calculate Salary</button>
+
+            <div class="output" id="result6">
+                Salary details will appear here.
+            </div>
+
+        </div>
+
+
+        <!-- TASK 7: Grade Evaluation -->
+
+        <div class="task">
+
+            <h2>Task 7: Grade Evaluation System</h2>
+
+            <input type="number" id="marks" placeholder="Enter marks (0-100)">
+
+            <br>
+
+            <button onclick="gradeEvaluation()">Check Grade</button>
+
+            <div class="output" id="result7">
+                Grade will appear here.
+            </div>
+
+        </div>
+
+
+        <!-- TASK 8: Login Validation -->
+
+        <div class="task">
+
+            <h2>Task 8: Login Validation</h2>
+
+            <input type="text" id="username" placeholder="Enter username">
+
+            <input type="password" id="password" placeholder="Enter password">
+
+            <br>
+
+            <button onclick="login()">Login</button>
+
+            <div class="output" id="result8">
+                Login status will appear here.
+            </div>
+
+        </div>
+
+
+        <!-- TASK 9: Electricity Bill Calculator -->
+
+        <div class="task">
+
+            <h2>Task 9: Electricity Bill Calculator</h2>
+
+            <p>
+                0-100 units: ₹5 per unit<br>
+                101-200 units: ₹7 per unit<br>
+                Above 200 units: ₹10 per unit
+            </p>
+
+            <input type="number" id="units" placeholder="Enter units consumed">
+
+            <br>
+
+            <button onclick="electricityBill()">Calculate Bill</button>
+
+            <div class="output" id="result9">
+                Electricity bill will appear here.
+            </div>
+
+        </div>
+
+
+        <!-- TASK 10: Discount Eligibility -->
+
+        <div class="task">
+
+            <h2>Task 10: Discount Eligibility</h2>
+
+            <input type="number" id="purchase" placeholder="Purchase amount">
+
+            <label>
+                Premium Member?
+                <select id="premium">
+                    <option value="true">Yes</option>
+                    <option value="false">No</option>
+                </select>
+            </label>
+
+            <br>
+
+            <button onclick="discount()">Check Discount</button>
+
+            <div class="output" id="result10">
+                Discount status will appear here.
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        // TASK 1: ARITHMETIC OPERATORS
+
+        function arithmetic() {
+
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            if (
+                document.getElementById("num1").value === "" ||
+                document.getElementById("num2").value === ""
+            ) {
+                document.getElementById("result1").innerHTML =
+                    "Please enter both numbers.";
+                return;
+            }
+
+            let sum = a + b;
+            let difference = a - b;
+            let product = a * b;
+            let quotient = b !== 0 ? a / b : "Cannot divide by zero";
+            let remainder = b !== 0 ? a % b : "Cannot divide by zero";
+
+            document.getElementById("result1").innerHTML =
+                "Sum: " + sum + "<br>" +
+                "Difference: " + difference + "<br>" +
+                "Product: " + product + "<br>" +
+                "Quotient: " + quotient + "<br>" +
+                "Remainder: " + remainder;
+
+        }
+
+
+        // TASK 2: ASSIGNMENT OPERATORS
+
+        function assignment() {
+
+            let value = 10;
+
+            value += 5;
+            value -= 3;
+            value *= 2;
+            value /= 4;
+
+            document.getElementById("result2").innerHTML =
+                "Final Value: " + value;
+
+        }
+
+
+        // TASK 3: COMPARISON OPERATORS
+
+        function comparison() {
+
+            let a = Number(document.getElementById("compare1").value);
+            let b = Number(document.getElementById("compare2").value);
+
+            if (
+                document.getElementById("compare1").value === "" ||
+                document.getElementById("compare2").value === ""
+            ) {
+                document.getElementById("result3").innerHTML =
+                    "Please enter both numbers.";
+                return;
+            }
+
+            document.getElementById("result3").innerHTML =
+                "Equal (==): " + (a == b) + "<br>" +
+                "Strict Equal (===): " + (a === b) + "<br>" +
+                "Greater Than (>): " + (a > b) + "<br>" +
+                "Less Than or Equal (<=): " + (a <= b);
+
+        }
+
+
+        // TASK 4: LOGICAL OPERATORS
+
+        function logical() {
+
+            let a = document.getElementById("bool1").value === "true";
+            let b = document.getElementById("bool2").value === "true";
+
+            let bothTrue = a && b;
+            let atLeastOneTrue = a || b;
+            let reverse = !a;
+
+            document.getElementById("result4").innerHTML =
+                "First Value: " + a + "<br>" +
+                "Second Value: " + b + "<br>" +
+                "Both True (&&): " + bothTrue + "<br>" +
+                "At Least One True (||): " + atLeastOneTrue + "<br>" +
+                "Reverse First Value (!): " + reverse;
+
+        }
+
+
+        // TASK 5: TERNARY OPERATOR
+
+        function evenOdd() {
+
+            let number = document.getElementById("evenNumber").value;
+
+            if (number === "") {
+                document.getElementById("result5").innerHTML =
+                    "Please enter a number.";
+                return;
+            }
+
+            number = Number(number);
+
+            let result = number % 2 === 0 ? "Even Number" : "Odd Number";
+
+            document.getElementById("result5").innerHTML = result;
+
+        }
+
+
+        // TASK 6: SALARY CALCULATOR
+
+        function salaryCalculator() {
+
+            let basicSalary = document.getElementById("salary").value;
+
+            if (basicSalary === "" || Number(basicSalary) < 0) {
+                document.getElementById("result6").innerHTML =
+                    "Please enter a valid basic salary.";
+                return;
+            }
+
+            basicSalary = Number(basicSalary);
+
+            let hra = basicSalary * 20 / 100;
+            let da = basicSalary * 10 / 100;
+            let tax = basicSalary * 8 / 100;
+
+            let netSalary = basicSalary;
+
+            netSalary += hra;
+            netSalary += da;
+            netSalary -= tax;
+
+            document.getElementById("result6").innerHTML =
+                "Basic Salary: ₹" + basicSalary.toFixed(2) + "<br>" +
+                "HRA (20%): ₹" + hra.toFixed(2) + "<br>" +
+                "DA (10%): ₹" + da.toFixed(2) + "<br>" +
+                "Tax (8%): ₹" + tax.toFixed(2) + "<br>" +
+                "<strong>Net Salary: ₹" + netSalary.toFixed(2) + "</strong>";
+
+        }
+
+
+        // TASK 7: GRADE EVALUATION SYSTEM
+
+        function gradeEvaluation() {
+
+            let marks = document.getElementById("marks").value;
+
+            if (marks === "") {
+                document.getElementById("result7").innerHTML =
+                    "Please enter marks.";
+                return;
+            }
+
+            marks = Number(marks);
+
+            let grade;
+
+            if (marks < 0 || marks > 100) {
+                grade = "Invalid Marks";
+            }
+
+            else if (marks >= 90 && marks <= 100) {
+                grade = "A";
+            }
+
+            else if (marks >= 75 && marks <= 89) {
+                grade = "B";
+            }
+
+            else if (marks >= 50 && marks <= 74) {
+                grade = "C";
+            }
+
+            else {
+                grade = "Fail";
+            }
+
+            document.getElementById("result7").innerHTML =
+                "Marks: " + marks + "<br>" +
+                "Grade: " + grade;
+
+        }
+
+
+        // TASK 8: LOGIN VALIDATION
+
+        function login() {
+
+            let storedUsername = "admin";
+            let storedPassword = "12345";
+
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            let result =
+                username === storedUsername &&
+                password === storedPassword
+                ? "Login Successful!"
+                : "Invalid Username or Password";
+
+            document.getElementById("result8").innerHTML = result;
+
+        }
+
+
+        // TASK 9: ELECTRICITY BILL CALCULATOR
+
+        function electricityBill() {
+
+            let units = document.getElementById("units").value;
+
+            if (units === "" || Number(units) < 0) {
+                document.getElementById("result9").innerHTML =
+                    "Please enter valid units.";
+                return;
+            }
+
+            units = Number(units);
+
+            let bill;
+
+            if (units <= 100) {
+                bill = units * 5;
+            }
+
+            else if (units <= 200) {
+                bill = units * 7;
+            }
+
+            else {
+                bill = units * 10;
+            }
+
+            document.getElementById("result9").innerHTML =
+                "Units Consumed: " + units + "<br>" +
+                "Rate Per Unit: Based on your unit range<br>" +
+                "<strong>Electricity Bill: ₹" + bill.toFixed(2) + "</strong>";
+
+        }
+
+
+        // TASK 10: DISCOUNT ELIGIBILITY
+
+        function discount() {
+
+            let amount = Number(document.getElementById("purchase").value);
+
+            let premium =
+                document.getElementById("premium").value === "true";
+
+            if (document.getElementById("purchase").value === "") {
+                document.getElementById("result10").innerHTML =
+                    "Please enter purchase amount.";
+                return;
+            }
+
+            let result =
+                amount > 5000 && premium
+                ? "Discount Applied"
+                : "No Discount";
+
+            document.getElementById("result10").innerHTML = result;
+
+        }
+
+    </script>
+
+</body>
+</html>
