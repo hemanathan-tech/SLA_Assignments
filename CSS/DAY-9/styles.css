@@ -1,0 +1,230 @@
+
+/* Common Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+
+/* 1. Center a Box */
+.center-container {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightblue;
+}
+
+.center-box {
+ width: 150px;
+ height: 150px;
+ background-color: tomato;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ font-weight: bold;
+ color: #f4f4f4;
+}
+
+
+/* 2. Horizontal Navigation Bar */
+
+.horizontal-nav{
+    display: flex;
+}
+.horizontal-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: navy;
+    padding: 20px;
+}
+
+.horizontal-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+/* 3. Vertical Navigation Bar */
+.vertical-nav {
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: darkslategray;
+    padding: 15px;
+    height: 250px;
+}
+
+.vertical-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+
+/* 4. Card Layout */
+.card-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+}
+
+.card h3 {
+    color: darkblue;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 20px;
+}
+
+.card button {
+    background-color: navy;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+/* 5. Align Items at the Bottom */
+.bottom-container {
+    height: 250px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-evenly;
+    background-color: lightblue;
+    padding: 10px;
+}
+
+.bottom-box {
+    width: 100px;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.box-one {
+    height: 80px;
+    background-color: red;
+}
+
+.box-two {
+    height: 120px;
+    background-color: green;
+}
+
+.box-three {
+    height: 160px;
+    background-color: blue;
+}
+
+.box-four {
+    height: 100px;
+    background-color: purple;
+}
+
+
+/* 6. Responsive Row to Column */
+.responsive-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.responsive-box {
+    flex: 1;
+    background-color: orange;
+    padding: 40px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+
+/* 7. Image Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gallery-item {
+    width: 30%;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px gray;
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.gallery-item p {
+    padding: 10px;
+    font-weight: bold;
+}
+
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .responsive-container {
+        flex-direction: column;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+
+    .gallery-item {
+        width: 100%;
+    }
+
+    .horizontal-nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
