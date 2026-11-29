@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAY 11 (JS)</title>
+</head>
+
+<body>
+
+    <h1>JavaScript Day 1</h1>
+
+    <hr>
+
+    <!-- Task 1: What is JavaScript? -->
+    <h2>1. What is JavaScript?</h2>
+
+    <p>
+        JavaScript is a programming language used to make
+        websites interactive and dynamic.
+    </p>
+
+    <hr>
+
+    <!-- Task 2: Hello JS -->
+    <h2>2. Hello JavaScript</h2>
+
+    <p id="hello"></p>
+
+    <hr>
+
+    <!-- Task 3: Name and Age -->
+    <h2>3. Name and Age</h2>
+
+    <p id="details"></p>
+
+    <hr>
+
+    <!-- Task 4: JavaScript Comments -->
+    <h2>4. JavaScript Comments</h2>
+
+    <p>Single-line and multi-line comments are written in the JavaScript code.</p>
+
+    <hr>
+
+    <!-- Task 5: Variables -->
+    <h2>5. JavaScript Variables</h2>
+
+    <h3>Original Values</h3>
+
+    <p id="original"></p>
+
+    <h3>After Reassigning Values</h3>
+
+    <p id="reassigned"></p>
+
+    <h3>After Redeclaring var</h3>
+
+    <p id="redeclared"></p>
+
+    <hr>
+
+    <h2>Check Console Output</h2>
+
+    <p>Right-click → Inspect → Console to see all JavaScript outputs.</p>
+
+
+    <script>
+
+        // TASK 1: JavaScript Introduction
+
+        console.log("JavaScript is a programming language.");
+
+
+        // TASK 2: Print Hello JS
+
+        document.getElementById("hello").innerHTML = "Hello JS";
+
+        console.log("Hello JS");
+
+
+        // TASK 3: Print Name and Age
+
+        let myName = "Hemanathan";
+        let myAge = 24;
+
+        console.log("My Name: " + myName);
+        console.log("My Age: " + myAge);
+
+        document.getElementById("details").innerHTML =
+            "My Name: " + myName + "<br>" +
+            "My Age: " + myAge;
+
+
+        // TASK 4: Single-line Comment
+
+        // This is a single-line comment
+
+
+        /*
+           This is a multi-line comment.
+           We can write multiple lines
+           inside this comment.
+        */
+
+
+        // TASK 5: Declare Variables
+
+        // Using var
+
+        var city = "Chennai";
+
+        // Using let
+
+        let age = 24;
+
+        // Using const
+
+        const country = "India";
+
+
+        // Display Original Values
+
+        console.log("Original Values:");
+
+        console.log("City: " + city);
+        console.log("Age: " + age);
+        console.log("Country: " + country);
+
+        document.getElementById("original").innerHTML =
+            "City: " + city + "<br>" +
+            "Age: " + age + "<br>" +
+            "Country: " + country;
+
+
+        // Reassigning Values
+
+        city = "Arakkonam";
+        age = 25;
+
+        // const country cannot be reassigned.
+
+        console.log("After Reassigning:");
+
+        console.log("City: " + city);
+        console.log("Age: " + age);
+        console.log("Country: " + country);
+
+        document.getElementById("reassigned").innerHTML =
+            "City: " + city + "<br>" +
+            "Age: " + age + "<br>" +
+            "Country: " + country;
+
+
+        // Redeclaring Variables
+
+        var city = "Ranipet";
+
+        // let age = 26; 
+        // Error: Cannot redeclare let variable.
+
+        // const country = "USA";
+        // Error: Cannot redeclare const variable.
+
+        console.log("After Redeclaring:");
+
+        console.log("City: " + city);
+
+        document.getElementById("redeclared").innerHTML =
+            "City: " + city;
+
+
+    </script>
+
+</body>
+</html>
