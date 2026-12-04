@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 19 - DOM Events</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            padding: 20px;
+        }
+
+        .task {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        #hoverBox, #eventBox {
+            background: lightblue;
+            padding: 30px;
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        .dark {
+            background: #222;
+            color: white;
+        }
+
+        .dark .task {
+            background: #444;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Day 19 - JS DOM Events & Event Listeners</h1>
+
+<!-- DOM EVENTS -->
+
+<h2>DOM Events Tasks</h2>
+
+<!-- Task 1 -->
+<div class="task">
+    <h3>1. Button Click</h3>
+    <button onclick="hello()">Click Me</button>
+    <p id="hello"></p>
+</div>
+
+<!-- Task 2 -->
+<div class="task">
+    <h3>2. Change Text Color</h3>
+    <p id="colorText">Change my color.</p>
+    <button onclick="changeColor()">Change Color</button>
+</div>
+
+<!-- Task 3 -->
+<div class="task">
+    <h3>3. Show Input Value</h3>
+    <input type="text" id="userInput">
+    <button onclick="showInput()">Show Text</button>
+    <p id="output"></p>
+</div>
+
+<!-- Task 4 -->
+<div class="task">
+    <h3>4. Count Clicks</h3>
+    <button onclick="countClick()">Click Count</button>
+    <p id="clickCount">Clicks: 0</p>
+</div>
+
+<!-- Task 5 -->
+<div class="task">
+    <h3>5. Mouse Hover</h3>
+    <div id="hoverBox"
+         onmouseover="hoverIn(this)"
+         onmouseout="hoverOut(this)">
+        Move Mouse Here
+    </div>
+</div>
+
+<!-- Task 6 -->
+<div class="task">
+    <h3>6. Double Click Event</h3>
+    <button ondblclick="doubleClick()">Double Click Me</button>
+</div>
+
+<!-- Task 7 -->
+<div class="task">
+    <h3>7. Keyboard Event</h3>
+    <input type="text" id="keyInput"
+           onkeydown="showKey(event)">
+    <p id="keyOutput"></p>
+</div>
+
+<!-- Task 8 -->
+<div class="task">
+    <h3>8. Hide and Show Text</h3>
+    <p id="hideText">Hello! I can hide and show.</p>
+    <button onclick="toggleText()">Hide / Show</button>
+</div>
+
+<!-- Task 9 -->
+<div class="task">
+    <h3>9. Change Image</h3>
+    <img id="myImage"
+         src="https://placehold.co/150x100/87CEEB/000000?text=Image+1"
+         width="150">
+    <br>
+    <button onclick="changeImage()">Change Image</button>
+</div>
+
+<!-- Task 10 -->
+<div class="task">
+    <h3>10. Focus and Blur</h3>
+    <input type="text" id="focusInput"
+           onfocus="focusIn(this)"
+           onblur="focusOut(this)"
+           placeholder="Enter your name">
+</div>
+
+
+<!-- EVENT LISTENER TASKS -->
+
+<h2>Event Listener Tasks</h2>
+
+<!-- Task 1 -->
+<div class="task">
+    <h3>1. Button Click Counter</h3>
+    <button id="counterBtn">Click Me</button>
+    <p id="counterOutput">Count: 0</p>
+</div>
+
+<!-- Task 2 -->
+<div class="task">
+    <h3>2. Change Text</h3>
+    <p id="changeText">Original Text</p>
+    <button id="changeBtn">Change Text</button>
+</div>
+
+<!-- Task 3 -->
+<div class="task">
+    <h3>3. Toggle Dark Mode</h3>
+    <button id="darkBtn">Dark Mode</button>
+</div>
+
+<!-- Task 4 -->
+<div class="task">
+    <h3>4. Mouse Hover Effect</h3>
+    <div id="eventBox">Move Mouse Here</div>
+</div>
+
+<!-- Task 5 -->
+<div class="task">
+    <h3>5. Live Input Display</h3>
+    <input type="text" id="liveInput"
+           placeholder="Type something">
+    <p id="liveOutput"></p>
+</div>
+
+<!-- Task 6 -->
+<div class="task">
+    <h3>6. Character Counter</h3>
+    <textarea id="message" placeholder="Type a message"></textarea>
+    <p id="charCount">Characters: 0</p>
+</div>
+
+<!-- Task 7 -->
+<div class="task">
+    <h3>7. Form Validation</h3>
+    <form id="myForm">
+        <input type="text" id="name" placeholder="Enter Name">
+        <br><br>
+        <input type="email" id="email" placeholder="Enter Email">
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <p id="formOutput"></p>
+</div>
+
+<!-- Task 8 -->
+<div class="task">
+    <h3>8. Keyboard Event</h3>
+    <input type="text" id="enterInput"
+           placeholder="Press Enter">
+    <p id="enterOutput"></p>
+</div>
+
+<!-- Task 9 -->
+<div class="task">
+    <h3>9. Add Items to a List</h3>
+    <input type="text" id="itemInput"
+           placeholder="Enter an item">
+    <button id="addBtn">Add Item</button>
+    <ul id="itemList"></ul>
+</div>
+
+<!-- Task 10 -->
+<div class="task">
+    <h3>10. Event Delegation - Delete Items</h3>
+    <ul id="deleteList">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+    </ul>
+    <p>Click any item to delete it.</p>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

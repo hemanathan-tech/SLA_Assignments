@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 18 - JS DOM</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            padding: 20px;
+        }
+
+        .task {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Day 18 - JavaScript DOM Assignment</h1>
+
+<!-- Task 1 -->
+<div class="task">
+    <h3>Task 1: getElementById()</h3>
+    <h2 id="heading">Hello JavaScript!</h2>
+    <button onclick="changeHeading()">Change Heading</button>
+</div>
+
+<!-- Task 2 -->
+<div class="task">
+    <h3>Task 2: Change Paragraph Style</h3>
+    <p id="para">This is a sample paragraph.</p>
+    <button onclick="changeStyle()">Change Style</button>
+</div>
+
+<!-- Task 3 -->
+<div class="task">
+    <h3>Task 3: getElementsByTagName()</h3>
+    <p>Paragraph One</p>
+    <p>Paragraph Two</p>
+    <p>Paragraph Three</p>
+    <p>Paragraph Four</p>
+    <button onclick="changeColor()">Change All to Green</button>
+</div>
+
+<!-- Task 4 -->
+<div class="task">
+    <h3>Task 4: Count List Items</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+    </ul>
+    <button onclick="countItems()">Count Items</button>
+    <p id="count"></p>
+</div>
+
+<!-- Task 5 -->
+<div class="task">
+    <h3>Task 5: getElementsByClassName()</h3>
+    <p class="sample">Paragraph One</p>
+    <p class="sample">Paragraph Two</p>
+    <p class="sample">Paragraph Three</p>
+    <button onclick="changeBackground()">Change Background</button>
+</div>
+
+<!-- Task 6 -->
+<div class="task">
+    <h3>Task 6: Disable All Buttons</h3>
+    <button class="disableBtn">Button 1</button>
+    <button class="disableBtn">Button 2</button>
+    <button class="disableBtn">Button 3</button>
+    <button class="disableBtn">Button 4</button>
+    <br>
+    <button onclick="disableButtons()">Disable All</button>
+</div>
+
+<!-- Task 7 -->
+<div class="task">
+    <h3>Task 7: querySelector()</h3>
+    <h2 id="title">Original Heading</h2>
+    <button onclick="changeTitle()">Change Title</button>
+</div>
+
+<!-- Task 8 -->
+<div class="task">
+    <h3>Task 8: querySelectorAll()</h3>
+    <p class="text">HTML</p>
+    <p class="text">CSS</p>
+    <p class="text">JavaScript</p>
+    <p class="text">React</p>
+    <p class="text">Node.js</p>
+    <button onclick="changeTexts()">Change All Text Styles</button>
+</div>
+
+
+<script src="./script.js"></script>
+</body>
+</html>
